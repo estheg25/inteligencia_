@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz sobre Inteligência Artificial</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+
+  
+   
+  <div id="parallax"></div>
+
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+  <header>
+    <h1 class="titulo">Quiz: Inteligência Artificial 🤖</h1>
+    <nav>
+      <a href="index.html">Conteúdos</a>
+      <a href="jogos.html">Jogos</a>
+      <a href="quiz.html" class="ativo">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro fade-in">
+      <h2>Teste seus conhecimentos!</h2>
+      <p>Responda as 10 perguntas abaixo e veja quantas você acerta!</p>
+    </section>
+
+    <form id="quizForm" class="quiz-container slide-up">
+      <!-- 10 perguntas -->
+      <div class="pergunta">
+        <h3>1️⃣ O que é Inteligência Artificial?</h3>
+        <label><input type="radio" name="q1" value="errado"> Um robô com sentimentos</label>
+        <label><input type="radio" name="q1" value="certo"> Uma tecnologia que imita a inteligência humana</label>
+        <label><input type="radio" name="q1" value="errado"> Um tipo de jogo de computador</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>2️⃣ Qual é um exemplo de IA no dia a dia?</h3>
+        <label><input type="radio" name="q2" value="errado"> Micro-ondas</label>
+        <label><input type="radio" name="q2" value="certo"> Assistente virtual (como Alexa ou Siri)</label>
+        <label><input type="radio" name="q2" value="errado"> Lâmpada comum</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>3️⃣ Quem “ensina” a IA a tomar decisões?</h3>
+        <label><input type="radio" name="q3" value="certo"> Humanos, através de dados e exemplos</label>
+        <label><input type="radio" name="q3" value="errado"> Outros robôs</label>
+        <label><input type="radio" name="q3" value="errado"> Ela aprende sozinha, sem ninguém</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>4️⃣ Qual desses NÃO é um uso comum da IA?</h3>
+        <label><input type="radio" name="q4" value="errado"> Diagnóstico médico</label>
+        <label><input type="radio" name="q4" value="errado"> Tradução automática</label>
+        <label><input type="radio" name="q4" value="certo"> Fazer comida fisicamente</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>5️⃣ O que o ChatGPT faz?</h3>
+        <label><input type="radio" name="q5" value="errado"> Tira fotos</label>
+        <label><input type="radio" name="q5" value="certo"> Cria textos e responde perguntas</label>
+        <label><input type="radio" name="q5" value="errado"> Controla drones</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>6️⃣ O que significa “machine learning”?</h3>
+        <label><input type="radio" name="q6" value="certo"> Aprendizado de máquina</label>
+        <label><input type="radio" name="q6" value="errado"> Aprendizado humano</label>
+        <label><input type="radio" name="q6" value="errado"> Um tipo de hardware</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>7️⃣ Onde a IA é usada atualmente?</h3>
+        <label><input type="radio" name="q7" value="errado"> Somente em fábricas</label>
+        <label><input type="radio" name="q7" value="certo"> Em vários lugares: apps, jogos, carros, hospitais...</label>
+        <label><input type="radio" name="q7" value="errado"> Só em robôs gigantes</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>8️⃣ Qual é um risco da IA?</h3>
+        <label><input type="radio" name="q8" value="errado"> Ajudar pessoas demais</label>
+        <label><input type="radio" name="q8" value="certo"> Substituir trabalhos humanos e causar desemprego</label>
+        <label><input type="radio" name="q8" value="errado"> Não conseguir aprender</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>9️⃣ O que é um algoritmo?</h3>
+        <label><input type="radio" name="q9" value="certo"> Uma sequência de instruções que a IA segue</label>
+        <label><input type="radio" name="q9" value="errado"> Um vírus de computador</label>
+        <label><input type="radio" name="q9" value="errado"> Um tipo de música eletrônica</label>
+      </div>
+
+      <div class="pergunta">
+        <h3>🔟 O que podemos esperar da IA no futuro?</h3>
+        <label><input type="radio" name="q10" value="certo"> Tecnologias mais inteligentes e úteis no dia a dia</label>
+        <label><input type="radio" name="q10" value="errado"> O fim dos computadores</label>
+        <label><input type="radio" name="q10" value="errado"> Que ela desapareça completamente</label>
+      </div>
+
+      <button type="button" id="btnVerResultado">Ver resultado</button>
+    </form>
+
+    <div id="resultadoFinal" class="resultado">
+      <p>✨ Responda todas as perguntas e clique em "Ver resultado"! ✨</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Site desenvolvido por <strong>[Seu Nome]</strong> • Projeto sobre Inteligência Artificial 🧠</p>
+  </footer>
+</body>
+</html>

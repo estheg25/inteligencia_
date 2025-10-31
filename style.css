@@ -1,0 +1,304 @@
+@font-face {
+  font-family: jogo;
+  src: url(Roundex.otf
+  );
+}
+@font-face {
+  font-family: jogos;
+  src: url(Globet-Bold-FFP.ttf);
+}
+h2{
+  font-family: jogos;
+}
+h1{
+  font-family: jogo;
+}
+
+
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #f5f5f5;
+  background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+  background-size: 600% 600%;
+  animation: gradientMove 15s ease infinite;
+}
+
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+header {
+  text-align: center;
+  padding: 20px 0;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+  font-size: 2.2em;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #00aaff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover, .ativo {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Seções com animação e estilo */
+section {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0, 255, 255, 0.4);
+}
+
+h2 {
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px 0;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: rgba(0, 255, 255, 0.2);
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-top: 1px solid #00ffff;
+  color: #ccc;
+}
+
+/* Animações de entrada */
+.fade-in {
+  animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-up {
+  animation: slideUp 1.5s ease-in;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.examples ul li {
+  margin: 12px 0;
+  background: rgba(0, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #00ffff;
+  transition: 0.3s;
+}
+
+.examples ul li:hover {
+  transform: translateX(5px);
+  background: rgba(0, 255, 255, 0.2);
+}
+
+.info, .future {
+  background: rgba(255, 255, 255, 0.08);
+  border-left: 4px solid #00aaff;
+}
+
+.info h2, .future h2 {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+/* Estilo para a página de Quiz */
+.quiz-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.pergunta {
+  background: rgba(255, 255, 255, 0.1);
+  border-left: 4px solid #00ffff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: 0.4s;
+}
+
+.pergunta:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0, 255, 255, 0.4);
+}
+
+.pergunta h3 {
+  color: #00ffff;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+label:hover {
+  color: #00ffff;
+}
+
+input[type="radio"] {
+  accent-color: #00ffff;
+  transform: scale(1.2);
+  margin-right: 8px;
+}
+
+/* Área final */
+.resultado {
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid #00ffff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  margin-top: 40px;
+  color: #00ffff;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+/* Botão do quiz */
+#btnVerResultado {
+  display: block;
+  margin: 30px auto;
+  background: #00ffff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btnVerResultado:hover {
+  background: #00aaff;
+  box-shadow: 0 0 15px #00ffff;
+}
+
+#resultadoFinal {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 255, 255, 0.1);
+  border-radius: 10px;
+  border: 1px solid #00ffff;
+  margin: 30px auto;
+  width: 80%;
+  color: #00ffff;
+  font-size: 1.2em;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+.stars, .stars2, .stars3 {
+    position: fixed;
+    top: 0; left: 0;
+     background-image: url(https://img.freepik.com/vetores-gratis/particle-de-tecnologia-abstrata-realista-de-fundo_23-2148431735.jpg?semt=ais_hybrid&w=740&q=80);
+  
+    width: 100%; height: 100%;
+    z-index: -1;
+}
+.stars { animation: moveStars 50s linear infinite; }
+.stars2 { animation: moveStars 100s linear infinite; opacity: 0.5; }
+.stars3 { animation: moveStars 150s linear infinite; opacity: 0.3; }
+@keyframes moveStars {
+    from { background-position: 0 0; }
+    to { background-position: -10000px 5000px; }
+}
+
+
+
+
+
+
+
+   body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 40px;
+      background: #f0f0f0;
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    #resultado {
+      margin-top: 20px;
+      font-size: 20px;
+    }
+    #placar {
+      margin-top: 15px;
+      font-size: 18px;
+    }

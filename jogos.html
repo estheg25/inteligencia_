@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogos com Inteligência Artificial</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="jogos.js"></script>
+</head>
+<body>
+
+   
+  <div id="parallax"></div>
+
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+  <header>
+    <h1 class="titulo">Jogos com Inteligência Artificial</h1>
+    <nav>
+      <a href="index.html">Conteúdos</a>
+      <a href="jogos.html" class="ativo">Jogos</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro fade-in">
+      <h2>IA nos Jogos</h2>
+      <p>
+        A Inteligência Artificial é uma das tecnologias mais importantes no mundo dos games!  
+        Ela permite que os inimigos aprendam com os jogadores, os personagens reajam de forma realista  
+        e que os jogos se tornem mais desafiadores e imersivos.
+      </p>
+    </section>
+
+    <section class="examples slide-up">
+      <h2>Jogos Famosos com IA</h2>
+      <ul>
+        <li><strong>The Last of Us:</strong> inimigos usam IA avançada para se esconder, atacar e proteger aliados.</li>
+        <li><strong>FIFA:</strong> jogadores controlados pelo computador analisam o campo e criam estratégias.</li>
+        <li><strong>Cyberpunk 2077:</strong> NPCs (personagens do mundo do jogo) têm comportamentos próprios e dinâmicos.</li>
+        <li><strong>Minecraft:</strong> criaturas e aldeões usam IA para reagir, fugir e sobreviver no ambiente.</li>
+      </ul>
+    </section>
+
+    <section class="info fade-in">
+      <h2>Como a IA melhora os jogos?</h2>
+      <p>
+        A IA é usada para criar desafios mais inteligentes, histórias personalizadas e ambientes realistas.
+        Com o avanço dessa tecnologia, os jogos se tornam cada vez mais parecidos com o mundo real — 
+        com personagens que aprendem, pensam e até demonstram emoções.
+      </p>
+    </section>
+
+
+    <section class="future slide-up">
+      <h2>O Futuro da IA nos Games</h2>
+      <p>
+        Em breve, veremos jogos com narrativas completamente adaptáveis, onde cada jogador vive uma experiência única.  
+        Imagine conversar com personagens que respondem de forma natural ou vilões que aprendem com seus erros!  
+        Esse é o poder da Inteligência Artificial nos jogos do futuro.
+      </p>
+    </section>
+  
+
+    
+
+  <h1>Jogo: Adivinhe o padrão da IA</h1>
+  <p>Escolha uma forma e veja se a IA consegue adivinhar!</p>
+
+  <div>
+    <button onclick="jogar('círculo')">Círculo</button>
+    <button onclick="jogar('quadrado')">Quadrado</button>
+    <button onclick="jogar('triângulo')">Triângulo</button>
+  </div>
+
+  <div id="resultado"></div>
+  <div id="placar">Você: 0 | IA: 0</div>
+
+  </main>
+  <footer>
+    <p>Site desenvolvido por <strong>[Seu Nome]</strong> • Projeto sobre Inteligência Artificial 🎮</p>
+  </footer>
+</body>
+</html>
